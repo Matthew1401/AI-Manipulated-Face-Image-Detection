@@ -1,0 +1,7 @@
+path,person_id,mod_type,label,split,proba_FAKE,prediction
+FACES_dataset/real_control/68648.png,68648,original,0,control,0.009317351562207296,0
+FACES_dataset/prompt_control/68648.png,68648,prompt_control,1,control,0.9999863736843846,1
+FACES_dataset/real_control/68741.png,68741,original,0,control,1.6264870107161925e-05,0
+FACES_dataset/prompt_control/68741.png,68741,prompt_control,1,control,0.9810978082745654,1
+FACES_dataset/real_control/69997.png,69997,original,0,control,0.00044979860245578237,0
+FACES_dataset/prompt_control/69997.png,69997,prompt_control,1,control,0.9960438013580417,1
